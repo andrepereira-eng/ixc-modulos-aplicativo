@@ -7,13 +7,13 @@ Pacotes públicos dos aplicativos. Extraem em `/var/www/aplicativo/`.
 No servidor (grava em `/var/www/aplicativo/`):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplicativo/main/modulos.tar.gz | sudo tar -xzf - -C /
+curl -fsSL https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplicativo/main/modulos.tar.gz | tar -xzf - -C /
 ```
 
 Ou o instalador:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplicativo/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplicativo/main/install.sh | bash
 ```
 
 Isso cria:
@@ -30,6 +30,6 @@ curl -fsSL https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplica
 ## Só um módulo
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplicativo/main/su_ticket_origem.gz | sudo tar -xzf - -C /
-curl -fsSL https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplicativo/main/visualizar_pdf.gz | sudo tar -xzf - -C /
+curl -fsSL https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplicativo/main/su_ticket_origem.gz | tar -xzf - -C /
+curl -fsSL https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplicativo/main/visualizar_pdf.gz | tar -xzf - -C /
 ```

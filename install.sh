@@ -6,7 +6,7 @@ BASE="https://raw.githubusercontent.com/andrepereira-eng/ixc-modulos-aplicativo/
 
 if [ "$(id -u)" -ne 0 ] && [ "$DEST" = "/" ]; then
   echo "Precisa de root para gravar em /var/www/aplicativo."
-  echo "Rode: curl -fsSL ${BASE}/install.sh | sudo bash"
+  echo "Rode como root: curl -fsSL ${BASE}/install.sh | bash"
   exit 1
 fi
 
